@@ -7,7 +7,7 @@ function MainLayout() {
     <>
       <Navbar />
 
-      <main>
+      <main className="h-screen">
         <Outlet />
       </main>
 
