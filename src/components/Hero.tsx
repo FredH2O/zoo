@@ -1,7 +1,12 @@
 import heroVideo from "../assets/videos/hero-video.mp4";
 import { Link } from "react-router-dom";
 
-const buttons = [
+type Button = {
+  name: string;
+  link: string;
+};
+
+const buttons: Button[] = [
   {
     name: "Plan Your Visit",
     link: "/",
@@ -29,7 +34,7 @@ function Hero() {
 
       <div className="absolute inset-0 bg-black/50"></div>
 
-      <div className="absolute inset-0 flex items-center justify-center flex-col">
+      <div className="absolute inset-0 flex items-center justify-center flex-col text-center px-3">
         <h1 className="text-5xl text-sand font-bold">
           Discover Wildlife Like Never Before
         </h1>
