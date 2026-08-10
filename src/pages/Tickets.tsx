@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ConfirmationModal from "../components/ConfirmationModal";
 
 function Tickets() {
   const [formData, setFormData] = useState({
@@ -7,6 +8,7 @@ function Tickets() {
     adultTickets: 0,
     childTickets: 0,
   });
+  const [showConfirmation, setShowConfirmation] = useState(false);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -19,6 +21,7 @@ function Tickets() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     console.log(formData);
+    setShowConfirmation(true);
     // TODO: send formData to your backend / payment provider
   };
 
@@ -29,7 +32,19 @@ function Tickets() {
     formData.adultTickets * adultPrice + formData.childTickets * childPrice;
 
   return (
-    <section className="h-screen flex justify-center items-center bg-earth text-white">
+    <section className="relative min-h-screen flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-20 bg-earth text-white px-6 py-32">
+      {/* heading block - */}
+      <div className="max-w-md text-center lg:text-left">
+        <h1 className="font-kavoon text-3xl lg:text-4xl leading-tight text-background">
+          Your day among the wild starts here
+        </h1>
+        <p className="mt-4 text-background/70 text-base leading-relaxed">
+          Book your visit and get up close with over 200 species, from towering
+          giraffes to the smallest tree frogs. Gates open daily at 9am.
+        </p>
+      </div>
+
+      {/* form */}
       <form
         onSubmit={handleSubmit}
         className="border rounded bg-primary flex flex-col gap-4 p-6 w-full max-w-sm"
@@ -100,6 +115,13 @@ function Tickets() {
           {total ? "Pay" : "Select a Ticket"}
         </button>
       </form>
+      {showConfirmation ? (
+        <ConfirmationModal
+          name={formData.name}
+          total={total}
+          onClose={() => setShowConfirmation(false)}
+        />
+      ) : null}
     </section>
   );
 }
