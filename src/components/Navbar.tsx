@@ -26,7 +26,7 @@ function Navbar() {
             <FaPaw className="text-sm" />
           </span>
           <span className="font-kavoon text-base xl:text-lg text-background tracking-wide">
-            Zoo Explorer
+            Zoo
           </span>
         </a>
 

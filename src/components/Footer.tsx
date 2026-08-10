@@ -29,7 +29,7 @@ function Footer() {
               <FaPaw className="text-sm" />
             </span>
             <span className="font-kavoon text-base xl:text-lg tracking-wide">
-              Zoo Explorer
+              Zoo
             </span>
           </a>
           <p className="text-sm text-background/60 max-w-xs">

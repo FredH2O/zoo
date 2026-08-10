@@ -35,7 +35,7 @@ function Hero() {
       <div className="absolute inset-0 bg-black/50"></div>
 
       <div className="absolute inset-0 flex items-center justify-center flex-col text-center px-3">
-        <h1 className="text-5xl text-sand font-bold">
+        <h1 className="text-5xl text-accent font-bold">
           Discover Wildlife Like Never Before
         </h1>
 
@@ -56,7 +56,7 @@ function Hero() {
               bg-white/15 border border-white/25 
               backdrop-blur-xs px-6 py-3 
               font-semibold text-white 
-              hover:bg-emerald-700 transition"
+              hover:bg-emerald-700 hover:text-accent transition"
             >
               {name}
             </Link>
