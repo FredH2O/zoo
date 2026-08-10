@@ -2,7 +2,7 @@ import { useState } from "react";
 import { FaBars, FaTimes, FaPaw } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
 
-type NavigationItem = {
+export type NavigationItem = {
   name: string;
   to: "/" | "/animals" | "/tickets" | "/about";
 };
@@ -18,7 +18,7 @@ function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] xl:w-[90%] max-w-6xl px-6 xl:px-8 py-3 bg-primary/85 backdrop-blur-md border border-sand/20 rounded-2xl xl:rounded-full shadow-[var(--shadow)] text-background">
+    <nav className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] xl:w-[90%] max-w-6xl px-6 xl:px-8 py-3 bg-primary/85 backdrop-blur-md border border-sand/20 rounded-2xl xl:rounded-full shadow(--shadow) text-background">
       <div className="flex items-center justify-between">
         {/* logo */}
         <a href="/" className="flex items-center gap-2.5 group">
@@ -48,7 +48,7 @@ function Navbar() {
                   <>
                     {name}
                     <span
-                      className={`absolute -bottom-1 left-0 h-[2px] bg-accent transition-all duration-300 ${
+                      className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${
                         isActive ? "w-full" : "w-0 group-hover:w-full"
                       }`}
                     />
