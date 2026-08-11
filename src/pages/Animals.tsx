@@ -3,6 +3,7 @@ import { MasonryPhotoAlbum } from "react-photo-album";
 import "react-photo-album/masonry.css";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
+import type { Photo } from "react-photo-album";
 
 import img1 from "../assets/images/1.jpg";
 import img2 from "../assets/images/2.jpg";
@@ -18,24 +19,24 @@ import img11 from "../assets/images/11.jpg";
 import img12 from "../assets/images/12.jpg";
 import img13 from "../assets/images/13.jpg";
 
-const photos = [
+const photos: Photo[] = [
   { src: img1, width: 800, height: 900 },
   { src: img2, width: 800, height: 900 },
   { src: img3, width: 1400, height: 900 },
-  { src: img4, width: 500, height: 900 },
+  { src: img4, width: 1400, height: 900 },
   { src: img5, width: 800, height: 900 },
-  { src: img6, width: 1800, height: 500 },
-  { src: img7, width: 1800, height: 1200 },
+  { src: img6, width: 1400, height: 500 },
+  { src: img7, width: 1400, height: 1200 },
   { src: img8, width: 1800, height: 9200 },
-  { src: img9, width: 400, height: 1900 },
+  { src: img9, width: 900, height: 500 },
   { src: img10, width: 800, height: 900 },
   { src: img11, width: 800, height: 900 },
   { src: img12, width: 800, height: 900 },
-  { src: img13, width: 800, height: 900 },
+  { src: img13, width: 800, height: 800 },
 ];
 
 function Animals() {
-  const [index, setIndex] = useState(-1);
+  const [index, setIndex] = useState<number>(-1);
 
   return (
     <section className="min-h-screen bg-background px-6 py-16 md:px-12">
@@ -51,7 +52,7 @@ function Animals() {
           <MasonryPhotoAlbum
             photos={photos}
             spacing={12}
-            onClick={({ index }) => setIndex(index)}
+            onClick={({ index }: { index: number }) => setIndex(index)}
             render={{
               image: (props) => (
                 <img

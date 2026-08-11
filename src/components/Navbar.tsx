@@ -10,7 +10,6 @@ export type NavigationItem = {
 const navigation: NavigationItem[] = [
   { name: "Home", to: "/" },
   { name: "Animals", to: "/animals" },
-  { name: "Tickets", to: "/tickets" },
   { name: "About", to: "/about" },
 ];
 
