@@ -1,3 +1,4 @@
+import FeaturedAnimal from "../components/FeaturedAnimal";
 import Hero from "../components/Hero";
 import PlanYourVisit from "../components/PlanYourVisit";
 
@@ -6,6 +7,7 @@ function Home() {
     <div className="relative">
       <Hero />
       <PlanYourVisit />
+      <FeaturedAnimal />
     </div>
   );
 }
