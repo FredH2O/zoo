@@ -2,6 +2,7 @@ import Conservation from "../components/Conservation";
 import FeaturedAnimal from "../components/FeaturedAnimal";
 import Hero from "../components/Hero";
 import PlanYourVisit from "../components/PlanYourVisit";
+import ZooNews from "../components/ZooNews";
 
 function Home() {
   return (
@@ -10,6 +11,7 @@ function Home() {
       <PlanYourVisit />
       <FeaturedAnimal />
       <Conservation />
+      <ZooNews />
     </div>
   );
 }
