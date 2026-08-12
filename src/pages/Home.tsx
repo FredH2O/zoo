@@ -1,3 +1,4 @@
+import Conservation from "../components/Conservation";
 import FeaturedAnimal from "../components/FeaturedAnimal";
 import Hero from "../components/Hero";
 import PlanYourVisit from "../components/PlanYourVisit";
@@ -8,6 +9,7 @@ function Home() {
       <Hero />
       <PlanYourVisit />
       <FeaturedAnimal />
+      <Conservation />
     </div>
   );
 }
