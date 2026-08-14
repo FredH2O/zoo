@@ -3,7 +3,7 @@ type Descriptions = { title: string; text: string };
 const descriptions: Descriptions[] = [
   {
     title: "🕘 Opening Hours",
-    text: " Open daily from 9:00 AM to 6:00 PM, including weekends and bank holidays. ",
+    text: "Open daily from 9:00 AM to 6:00 PM, including weekends and bank holidays. ",
   },
   {
     title: "🎟️ Tickets",
@@ -40,9 +40,11 @@ function PlanYourVisit() {
         </div>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {descriptions.map(({ title, text }) => (
+          {descriptions.map(({ title, text }, index) => (
             <div
               key={title}
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
               className="rounded-2xl bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
             >
               <h3 className="text-xl font-semibold">{title}</h3>

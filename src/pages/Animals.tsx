@@ -18,6 +18,8 @@ import img10 from "../assets/images/10.jpg";
 import img11 from "../assets/images/11.jpg";
 import img12 from "../assets/images/12.jpg";
 import img13 from "../assets/images/13.jpg";
+import DiscoverMore from "../components/DiscoverMore";
+import AnimalCare from "../components/AnimalCare";
 
 const photos: Photo[] = [
   { src: img1, width: 800, height: 900 },
@@ -65,8 +67,9 @@ function Animals() {
               ),
             }}
           />
+          <DiscoverMore />
         </div>
-
+        <AnimalCare />
         <Lightbox
           slides={photos}
           open={index >= 0}
