@@ -17,7 +17,7 @@ function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] xl:w-[90%] max-w-6xl px-6 xl:px-8 py-3 bg-primary/85 backdrop-blur-md border border-sand/20 rounded-2xl xl:rounded-full shadow(--shadow) text-background">
+    <nav className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] md:w-[90%] max-w-6xl px-6 xl:px-8 py-3 bg-primary/85 backdrop-blur-md border border-sand/20 rounded-2xl xl:rounded-full shadow(--shadow) text-background">
       <div className="flex items-center justify-between">
         {/* logo */}
         <a href="/" className="flex items-center gap-2.5 group">
@@ -30,7 +30,7 @@ function Navbar() {
         </a>
 
         {/* desktop nav */}
-        <ul className="hidden xl:flex items-center gap-8 font-dm">
+        <ul className="hidden md:flex items-center gap-8 font-dm">
           {navigation.map(({ name, to }) => (
             <li key={to}>
               <NavLink
@@ -61,7 +61,7 @@ function Navbar() {
         {/* tickets CTA - desktop only */}
         <NavLink
           to="/tickets"
-          className="hidden xl:inline-flex items-center rounded-full bg-accent px-5 py-2 font-dm text-sm font-medium text-heading hover:bg-accent/90 transition-colors"
+          className="hidden md:inline-flex items-center rounded-full bg-accent px-5 py-2 font-dm text-sm font-medium text-heading hover:bg-accent/90 transition-colors"
         >
           Get Tickets
         </NavLink>
@@ -71,7 +71,7 @@ function Navbar() {
           aria-label="Toggle navigation menu"
           aria-expanded={open}
           onClick={() => setOpen(!open)}
-          className="xl:hidden text-xl text-background"
+          className="md:hidden text-xl text-background"
         >
           {open ? <FaTimes /> : <FaBars />}
         </button>
@@ -79,7 +79,7 @@ function Navbar() {
 
       {/* mobile dropdown */}
       {open && (
-        <ul className="xl:hidden mt-4 pt-4 border-t border-sand/20 flex flex-col gap-1 font-dm">
+        <ul className="md:hidden mt-4 pt-4 border-t border-sand/20 flex flex-col gap-1 font-dm">
           {navigation.map(({ name, to }) => (
             <li key={to}>
               <NavLink

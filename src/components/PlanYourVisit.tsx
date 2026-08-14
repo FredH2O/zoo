@@ -41,7 +41,10 @@ function PlanYourVisit() {
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {descriptions.map(({ title, text }) => (
-            <div className="rounded-2xl bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div
+              key={title}
+              className="rounded-2xl bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+            >
               <h3 className="text-xl font-semibold">{title}</h3>
               <p className="mt-3 text-slate-600">{text}</p>
             </div>
